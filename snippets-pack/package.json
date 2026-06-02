@@ -1,0 +1,25 @@
+{
+    "name": "snippets-pack",
+    "displayName": "Bootstrap Snippets 5 Pack",
+    "description": "Шаблоны страниц",
+    "version": "1.0.0",
+    "publisher": "genry-r13",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Snippets"
+    ],
+    "contributes": {
+        "snippets": [
+            {
+                "language": "html",
+                "path": "./snippets/html.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TyomaKarp/snippets-pack"
+    }
+}
